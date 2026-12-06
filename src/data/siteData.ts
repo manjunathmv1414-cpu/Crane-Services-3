@@ -1,12 +1,21 @@
+import heroMobileCrane from '../assets/images/hero_mobile_crane_1795369742786.jpg';
+import machineryMove from '../assets/images/service_machinery_move_1795369745590.jpg';
+import structuralSteel from '../assets/images/service_structural_steel_1795369758085.jpg';
+import infrastructureBridge from '../assets/images/service_infrastructure_bridge_1795369741980.jpg';
+import warehouseHandling from '../assets/images/service_warehouse_handling_1795369741887.jpg';
+import craneHookDetail from '../assets/images/crane_hook_detail_1795369745337.jpg';
+import equipmentFleetYard from '../assets/images/equipment_fleet_yard_1795369743119.jpg';
+import closingSilhouette from '../assets/images/closing_crane_silhouette_1795369742994.jpg';
+
 export const IMAGES = {
-  heroMobileCrane: '/src/assets/images/hero_mobile_crane_1795369742786.jpg',
-  machineryMove: '/src/assets/images/service_machinery_move_1795369745590.jpg',
-  structuralSteel: '/src/assets/images/service_structural_steel_1795369758085.jpg',
-  infrastructureBridge: '/src/assets/images/service_infrastructure_bridge_1795369741980.jpg',
-  warehouseHandling: '/src/assets/images/service_warehouse_handling_1795369741887.jpg',
-  craneHookDetail: '/src/assets/images/crane_hook_detail_1795369745337.jpg',
-  equipmentFleetYard: '/src/assets/images/equipment_fleet_yard_1795369743119.jpg',
-  closingSilhouette: '/src/assets/images/closing_crane_silhouette_1795369742994.jpg',
+  heroMobileCrane,
+  machineryMove,
+  structuralSteel,
+  infrastructureBridge,
+  warehouseHandling,
+  craneHookDetail,
+  equipmentFleetYard,
+  closingSilhouette,
 } as const;
 
 export const COMPANY_INFO = {
