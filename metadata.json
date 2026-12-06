@@ -1,0 +1,6 @@
+{
+  "name": "Kronverk Heavy Lifting",
+  "description": "Specialist crane rental and heavy lifting support for construction, infrastructure, industrial machinery movement, and complex equipment installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
